@@ -457,7 +457,7 @@
  },
  {
   "tourn_id": 41940,
-  "name": "5th Big Ten Online",
+  "name": "5th Big Tent Online",
   "season": "2026-27",
   "start": "2026-12-04",
   "location": "Online",
@@ -469,6 +469,14 @@
   "season": "2026-27",
   "start": "2027-01-03",
   "location": "Lawrence, KS",
+  "divisions_listed": "JV, Nov, Open"
+ },
+ {
+  "tourn_id": 42249,
+  "name": "4th Annual Sunflower Swing Part 2 Hosted by K State",
+  "season": "2026-27",
+  "start": "2027-01-07",
+  "location": "Manhattan, KS",
   "divisions_listed": "JV, Nov, Open"
  },
  {
