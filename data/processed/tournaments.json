@@ -504,6 +504,22 @@
   "divisions_listed": "jcard, ocx, vcard"
  },
  {
+  "tourn_id": 42541,
+  "name": "Hoosier Invitational Tournament 2027",
+  "season": "2026-27",
+  "start": "2027-01-23",
+  "location": "Bloomington, IN",
+  "divisions_listed": "1-Open, 3-Nov, JV"
+ },
+ {
+  "tourn_id": 42462,
+  "name": "James Madison University College Debate Tournament",
+  "season": "2026-27",
+  "start": "2027-01-29",
+  "location": "Harrisonburg, VA",
+  "divisions_listed": "JV, Nov, Open"
+ },
+ {
   "tourn_id": 41199,
   "name": "UTSA Earthseed Invitational",
   "season": "2026-27",
@@ -518,5 +534,13 @@
   "start": "2027-02-27",
   "location": "New York, NY",
   "divisions_listed": "JV, Nov, Open"
+ },
+ {
+  "tourn_id": 42549,
+  "name": "JVNovice Nationals at Fairmont State University",
+  "season": "2026-27",
+  "start": "2027-03-05",
+  "location": "Fairmont, WV",
+  "divisions_listed": "JV, Nov"
  }
 ]
