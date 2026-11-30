@@ -542,5 +542,21 @@
   "start": "2027-03-05",
   "location": "Fairmont, WV",
   "divisions_listed": "JV, Nov"
+ },
+ {
+  "tourn_id": 42560,
+  "name": "ADA Nationals at the University of Minnesota",
+  "season": "2026-27",
+  "start": "2027-03-06",
+  "location": "Minneapolis, MN",
+  "divisions_listed": "JV, Nov, Open"
+ },
+ {
+  "tourn_id": 42642,
+  "name": "CEDA Nationals at Suffolk",
+  "season": "2026-27",
+  "start": "2027-04-08",
+  "location": "Boston, MA",
+  "divisions_listed": "O-Pers"
  }
 ]
