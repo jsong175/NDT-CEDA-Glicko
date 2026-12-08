@@ -461,7 +461,7 @@
   "season": "2026-27",
   "start": "2026-12-04",
   "location": "Online",
-  "divisions_listed": "ACCA, ACEX, ACINF, ACPOI, ACPRO, BCADS, BCDI, BCDUO, BImp2, BCPer, BCPOE, JVAPD, JVBP, JVCARD, JVCPF, JHSLD, JHSCX, JHSPF, JIPDA, JCEDA, JNEDA, JVLD, JNPDA, JTIPDA, NAPDA, NBP, NCARD, NCPF, NHSLD, NHSCX, NHSPF, NCEDA, NNEDA, NLD, NNPDA, NIPDA, VAPDA, VBP, VCARD, VCPF, VHSLD, VHSCX, VHSPF, VIPDA, VCEDA, VNEDA, VLD, VNPDA, VTIPDA"
+  "divisions_listed": "JCEDA, NCEDA, VCEDA"
  },
  {
   "tourn_id": 41472,
@@ -496,6 +496,22 @@
   "divisions_listed": "CEDA, JVCEDA, NCEDA"
  },
  {
+  "tourn_id": 42708,
+  "name": "2027 Rutgers University Newark Brick City Round Robin",
+  "season": "2026-27",
+  "start": "2027-01-16",
+  "location": "Newark, NJ",
+  "divisions_listed": "BCRR"
+ },
+ {
+  "tourn_id": 42754,
+  "name": "USNA Crowe Warken Debates",
+  "season": "2026-27",
+  "start": "2027-01-16",
+  "location": "Online",
+  "divisions_listed": "JV, Novic, Open"
+ },
+ {
   "tourn_id": 41101,
   "name": "ASU College Tournament",
   "season": "2026-27",
@@ -518,6 +534,14 @@
   "start": "2027-01-29",
   "location": "Harrisonburg, VA",
   "divisions_listed": "JV, Nov, Open"
+ },
+ {
+  "tourn_id": 42766,
+  "name": "Texas Open",
+  "season": "2026-27",
+  "start": "2027-02-06",
+  "location": "Austin, TX",
+  "divisions_listed": "JV, NOV, OP"
  },
  {
   "tourn_id": 41199,
